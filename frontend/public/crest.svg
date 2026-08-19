@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" role="img" aria-label="Indus Valley University crest">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7be7a"/>
+      <stop offset="1" stop-color="#9a7a38"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 2 L74 14 V46 C74 70 58 86 40 94 C22 86 6 70 6 46 V14 Z" fill="#12203a" stroke="url(#gold)" stroke-width="2.2"/>
+  <path d="M40 8 L68 18 V45 C68 66 54 80 40 87 C26 80 12 66 12 45 V18 Z" fill="none" stroke="#c4a35a" stroke-width="0.7" opacity="0.7"/>
+  <path d="M20 58 C28 54 34 56 40 60 C46 56 52 54 60 58 C54 64 47 66 40 64 C33 66 26 64 20 58 Z" fill="#8b2942"/>
+  <path d="M24 36 H56 V50 H24 Z" fill="#f4efe6"/>
+  <path d="M40 36 V50" stroke="#12203a" stroke-width="1.2"/>
+  <path d="M24 36 C30 33 35 33 40 36 C45 33 50 33 56 36" fill="none" stroke="#8b2942" stroke-width="1.6"/>
+  <circle cx="40" cy="28" r="4.2" fill="#c4a35a"/>
+  <path d="M40 24.6 V31.4 M36.6 28 H43.4" stroke="#12203a" stroke-width="1.1"/>
+  <text x="40" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#d7be7a" letter-spacing="1.4">IVU</text>
+</svg>
